@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<title>Selecione as imagens</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+	<div class="wrapper">
+		<header class="main-header">
+			<a href="https://www.bcn.care/pacweb/" class="logo">
+				<span class="logo-lg"><b>BCN</b> Medical Systems</span>
+			</a>
+			<nav class="navbar navbar-static-top" role="navigation">
+				<!-- <div class="navbar-custom-menu">
+				  <ul class="nav navbar-nav">
+					<li class="dropdown user user-menu">
+					  <a href="#">
+						<img src="https://archicad-talk.graphisoft.com/styles/FLATBOOTS/theme/images/user4.png" class="user-image">
+						<span class="hidden-xs">Usuário</span>
+						<i class="glyphicon glyphicon-cog" style="padding-left: 15px;"></i>
+					  </a>
+					</li>
+				  </ul>
+				</div>   -->
+			</nav>
+		</header>
+		<aside class="main-sidebar">
+			<section class="sidebar">
+				<ul class="sidebar-menu">
+					<!--<li class="header">Cadastros</li> Header do sidebar, posso colocar ou não -->
+					<li class="active">
+						<!--<a href="https://www.bcn.care/pacweb/"><i class="glyphicon glyphicon-home"></i><span
+					  class="hidden-xs">Página Inicial</span></a>-->
+					</li>
+				</ul>
+
+
+			</section>
+		</aside>
+		<div class="content-wrapper">
+			<section class="content-header-top">
+				<!--<a class="btn btn-danger btn-sm pull-right" href="https://www.bcn.care/pacweb/">Cancelar</a>-->
+			</section>
+			<section class="content-header">
+				<div class="panel panel-default">
+					<div class="form-inline">
+						<h1>Selecione as imagens que deseja exibir</h1>
+						<div class="container">
+							<div class="row" id="combo">
+							</div>
+							<br><br>
+							<button type="button" name="carregar" class="btn btn-primary btn-lg"
+								onclick="action()">Selecionar</button>
+							<br><br>
+
+						</div>
+					</div>
+
+				</div>
+			</section>
+
+
+
+		</div>
+	</div>
+
+	<div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+		<div class="modal-dialog modal-dialog-centered" role="document">
+		  <div class="modal-content">
+			<div class="modal-header">
+			  <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+			  <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+				<span aria-hidden="true">&times;</span>
+			  </button>
+			</div>
+			<div class="modal-body">
+			  <h3>Imagens salvas com sucesso.</h3>
+			</div>
+			<div class="modal-footer">
+			  <button type="button" class="btn btn-primary" onclick="fdp()">Ver PDF</button>
+			  <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+			</div>
+		  </div>
+		</div>
+	  </div>
+
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<script src="js/script.js"></script>
+
+</body>
+
+</html>

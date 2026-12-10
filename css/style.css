@@ -1,0 +1,389 @@
+/* CSS DO UPLOAD */
+#drop-area {
+  border: 2px dashed #ccc;
+  border-radius: 20px;
+  font-family: sans-serif;
+  margin: 0px auto;
+  padding: 20px;
+}
+
+#lista{
+  border-radius: 20px;
+  /* width: 580px; */
+  font-family: sans-serif;
+  margin: 10px auto;
+  padding: 20px;
+}
+
+#drop-area.highlight {
+  border-color: purple;
+}
+p {
+  margin-top: 0;
+}
+.my-form {
+  margin-bottom: 10px;
+}
+#gallery {
+  margin-top: 20px;
+}
+#gallery img {
+  width: 50px;
+  margin-bottom: 10px;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+.button_upload {
+  display: inline-block;
+  padding: 10px;
+  background: #ccc;
+  cursor: pointer;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin: 0 30%;
+  margin-bottom: 10px; 
+}
+.button_upload:hover {
+  background: #ddd;
+}
+#progress-bar{
+  padding: 5px;
+}
+
+#fileElem {
+  display: none;
+}
+@media only screen and (max-width: 780px){
+  .button_upload{
+    margin: 0 15%;
+    text-align: center;
+  }
+  .my-form {
+    margin-bottom: 15px;
+  }
+}
+
+@media only screen and (max-width: 1700px){
+  .container{
+    width: 80%;
+  }
+}
+
+.form-inline{
+    width: 75%;
+    margin-left: 10%;
+    margin-left: 20%;
+    text-align: center;
+    background-color: white;
+}
+.container{
+    top: 70%;
+    
+}
+img{
+   
+    margin-right: 10%;
+    width: 100%;
+}
+
+.toggle-btn{
+    width:80px;
+    height:40px;
+    background:gray;
+    border-radius:30px;
+    padding:5px;
+    margin-left: 40%;
+    margin-right: 10%;
+}
+.toggle-btn > .inner-circle{
+    width:30px;
+    height:30px;
+    background:#fff;
+    border-radius: 50%;
+    transition:all 300ms ease-in-out;
+    
+}
+
+.toggle-btn.active{
+    background:#00acee;
+}
+
+.toggle-btn.active > .inner-circle{
+    margin-left: 40px;
+}
+
+.img {
+    opacity:30%; 
+}
+
+.img_cr {
+  opacity:30%; 
+}
+
+.img_mrct {
+  opacity: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: .5s ease;
+  backface-visibility: hidden;
+}
+
+.img_cr.active {
+  opacity:100%; 
+}
+
+.img.active {
+    opacity:100%; 
+}
+
+.img_mrct.active {
+  opacity:100%; 
+}
+
+.fig{
+  display: inline-block;
+  position: relative;
+}
+
+.fig figcaption{
+  transition: .5s ease;
+  opacity: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.fig:visited{
+  opacity: 0.5;
+}
+
+.text {
+  background-color: #04a96d;
+  color: white;
+  top: 45%;
+  font-size: 16px;
+  padding: 2% 15px;
+}
+
+.fig:hover .img_mrct {
+  opacity: 0.3;
+}
+
+
+.fig:hover figcaption {
+  opacity: 1;
+}
+
+
+/*#fig figcaption {
+  transition: .5s ease;
+  opacity: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+#fig:hover .img_mrct {
+  opacity: 0.3;
+}
+
+#fig:hover figcaption {
+  opacity: 1;
+}
+
+*/
+
+.modal-body img{
+    width:80%;
+}
+.form{
+  background-color: white;
+  width: 70%;
+  margin-left: 15%;
+  margin-right: 15%;
+  border-radius: 0.5%;
+  text-align: center;
+}
+
+
+
+.td{
+  width:30%;
+}
+.check{
+  margin-right:30%;
+}
+
+
+
+/* The switch - the box around the slider */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+
+/* Rounded sliders */
+.slider.round {
+  border-radius: 34px;
+}
+
+.slider.round:before {
+  border-radius: 50%;
+}
+
+#form_indx{
+  display:none;
+}
+
+#form_mrct{
+  display: none;
+}
+#form_mrct_ii{
+  display: none;
+  margin-left: -15%;
+}
+
+a {
+  text-decoration: none;
+  display: inline-block;
+  padding: 8px 16px;
+}
+
+a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.previous {
+  background-color: #f1f1f1;
+  color: black;
+}
+
+.next {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.round {
+  border-radius: 50%;
+}
+
+.tooltip {
+  position: relative;
+  display: inline-block;
+  border-bottom: 1px dotted black;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  background-color: black;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+
+  /* Position the tooltip */
+  position: absolute;
+  z-index: 1;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+}
+
+#automatica{
+  visibility: hidden;
+}
+#automatica_ii{
+  visibility: hidden;
+}
+
+#numero{
+  margin-left: -10%;
+}
+
+.modal-body .form-select{
+  margin-left: 45%;
+  font-size: large;
+}
+
+#subtitl{
+  visibility: hidden;
+}
+
+.table-image td{
+  background-color: black;
+  border: 5px solid white;
+}
+
+#acao{
+  visibility: hidden;
+}
+
+.content-header-top button{
+  visibility: hidden;
+}
+
+#prefx td{
+  width: 10%;
+}
+
+.form h1{
+  margin-left: -5%;
+}

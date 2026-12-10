@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>BCN CARE</title>
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"
+        integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+    <link rel="stylesheet"
+        href="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.css">
+    <link rel="stylesheet"
+        href="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.css.map">
+    <link rel="stylesheet"
+        href="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.min.css">
+    <link rel="stylesheet"
+        href="http://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/css/bootstrap-datepicker.standalone.css">
+    <link rel="stylesheet" href="https://github.com/kazzkiq/balloon.css.git">
+
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/login1.css">
+    <link rel="stylesheet" href="css/css.css">
+    <link rel="stylesheet" href="css/css1.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/styleRecorder.css">
+    <style>
+        :root {
+            --page-bg: #f3f6fa;
+            --surface: #ffffff;
+            --ink: #172b4d;
+            --muted: #64748b;
+            --line: #e2e8f0;
+            --brand: #1769aa;
+            --brand-dark: #124e7c;
+            --success: #16835d;
+            --shadow: 0 12px 32px rgba(20, 42, 70, .08);
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            height: auto;
+        }
+
+        body#htmlbody {
+            overflow-x: hidden;
+            background: var(--page-bg);
+            background-image: linear-gradient(180deg, #eaf2f9 0, var(--page-bg) 260px);
+            background-attachment: fixed;
+            color: var(--ink);
+            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+        }
+
+        #logoesquerda.logo {
+            min-height: 64px;
+            display: flex;
+            align-items: center;
+            padding: 0 6vw;
+            background: #123b5d;
+            color: #fff;
+            font-size: 17px;
+            font-weight: 600;
+            letter-spacing: .02em;
+            box-shadow: 0 2px 8px rgba(15, 40, 64, .18);
+        }
+
+        .wrapper5 {
+            height: auto;
+            min-height: calc(100vh - 64px);
+            overflow: visible;
+            padding: 44px 24px 64px;
+        }
+
+        .wrapper5 .content-wrapper {
+            max-width: 1440px;
+            margin: 0 auto;
+        }
+
+        .wrapper5 .form {
+            width: 100%;
+            margin: 0;
+            padding: 34px 38px 38px;
+            border: 1px solid rgba(214, 225, 236, .9);
+            border-radius: 14px;
+            background: var(--surface);
+            box-shadow: var(--shadow);
+            text-align: left;
+        }
+
+        .wrapper5 .form h1 {
+            margin: 0 0 8px;
+            padding: 0;
+            color: var(--ink);
+            font-size: 28px;
+            font-weight: 650;
+            letter-spacing: -.025em;
+            text-align: left;
+        }
+
+        .page-description {
+            margin: 0 0 28px;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        #form_mrct,
+        #form_mrct_ii {
+            margin: 0 0 22px;
+            padding: 14px 16px;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #f8fafc;
+        }
+
+        #form_mrct .row,
+        #form_mrct_ii .row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin: 0;
+        }
+
+        #numero,
+        #numero_ii {
+            min-width: 38px;
+            padding: 8px 11px;
+            border-radius: 8px;
+            background: #e7f1f8;
+            color: var(--brand-dark);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .wrapper5 .btn {
+            min-height: 40px;
+            border-radius: 7px;
+            font-weight: 600;
+            transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+        }
+
+        .wrapper5 .btn-light {
+            border: 1px solid #cbd5e1;
+            background: #fff;
+            color: #334155;
+        }
+
+        .wrapper5 .btn-light:hover,
+        .wrapper5 .btn-light:focus {
+            border-color: #94a3b8;
+            background: #f1f5f9;
+            color: var(--ink);
+        }
+
+        .wrapper5 .btn-primary {
+            border-color: var(--brand);
+            background: var(--brand);
+        }
+
+        .wrapper5 .btn-primary:hover,
+        .wrapper5 .btn-primary:focus {
+            border-color: var(--brand-dark);
+            background: var(--brand-dark);
+        }
+
+        .wrapper5 .container {
+            position: static;
+            width: 100%;
+            padding: 0;
+        }
+
+        #combo {
+            margin: 0;
+        }
+
+        #combo table.table-image {
+            display: block;
+            width: 100%;
+            margin: 0;
+            border: 0;
+            border-collapse: separate;
+            border-spacing: 12px;
+        }
+
+        #combo table.table-image tr {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        #combo table#prefx tr {
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+        }
+
+        #combo table.table-image td {
+            display: block;
+            width: auto;
+            min-width: 0;
+            margin: 0 !important;
+            padding: 8px;
+            overflow: hidden;
+            border: 1px solid var(--line);
+            border-radius: 10px;
+            background: #f8fafc;
+            vertical-align: middle;
+        }
+
+        #combo table.table-image img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 380px;
+            margin: 0;
+            border-radius: 5px;
+            background: #0f172a;
+            object-fit: contain;
+            cursor: pointer;
+            transition: opacity .18s ease, box-shadow .18s ease;
+        }
+
+        #combo table#prefx img {
+            max-height: 250px;
+        }
+
+        #combo .fig {
+            display: block;
+            width: 100%;
+        }
+
+        #combo .fig figcaption {
+            width: max-content;
+            max-width: 90%;
+            padding: 9px 14px;
+            border-radius: 6px;
+            background: rgba(18, 59, 93, .92);
+            color: #fff;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        #acao {
+            min-width: 190px;
+            min-height: 48px;
+            margin: 8px auto 24px;
+            padding: 12px 24px;
+            border: 0;
+            border-radius: 8px;
+            background: var(--success);
+            box-shadow: 0 5px 12px rgba(22, 131, 93, .18);
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        #acao:hover,
+        #acao:focus {
+            background: #116b4c;
+            color: #fff;
+            transform: translateY(-1px);
+        }
+
+        .wrapper5 .modal-content {
+            border: 0;
+            border-radius: 12px;
+            box-shadow: 0 18px 48px rgba(15, 40, 64, .2);
+        }
+
+        .wrapper5 .modal-header,
+        .wrapper5 .modal-footer {
+            border-color: var(--line);
+        }
+
+        .wrapper5 .modal-title {
+            color: var(--ink);
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .wrapper5 .modal-body h3 {
+            color: var(--ink);
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        @media (max-width: 767px) {
+            .wrapper5 {
+                padding: 24px 14px 40px;
+            }
+
+            .wrapper5 .form {
+                padding: 24px 18px;
+            }
+
+            .wrapper5 .form h1 {
+                font-size: 23px;
+            }
+
+            #combo table.table-image tr {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+
+            #combo table#prefx tr {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            #combo table.table-image {
+                border-spacing: 6px;
+            }
+        }
+
+        @media (max-width: 420px) {
+            #form_mrct,
+            #form_mrct_ii {
+                padding: 12px;
+            }
+
+            #form_mrct .row,
+            #form_mrct_ii .row {
+                gap: 7px;
+            }
+
+            .wrapper5 .btn {
+                padding: 8px 10px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body id="htmlbody">
+    <div id="logoesquerda" class="logo">BCN Medical Systems<span class="pull-right"></span></div>
+
+    <div class="wrapper5" style="display: block;">
+        <div class="content-wrapper">
+            <div class="form">
+                <h1>Selecione as imagens</h1>
+                <p class="page-description">Clique nas imagens para incluí-las na seleção. Depois, gere o PDF ou use a seleção automática para organizar o exame.</p>
+
+                <div id="form_mrct">
+                    <div class="row">
+                        <span class="label label-info badge-pill" id="numero">0</span>
+                        &nbsp; &nbsp; &nbsp; &nbsp;
+                        <button type="button" class="btn btn-light" id="all_1"
+                            onmouseover="Tip('Selecionar toda a página.')" onmouseout="UnTip()">Selecionar</button>
+                        <button type="button" id="automatica" class="btn btn-primary" onclick="render_select()">Seleção
+                            Automática</button>
+                        <button type="button" class="btn btn-light active" id="all_2"
+                            onmouseover="Tip('Desmarcar toda a página.')" onmouseout="UnTip()">Desmarcar</button>
+                    </div>
+                </div>
+                <div class="form-check" id="form_indx">
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="all_1">
+                    <label class="form-check-label" for="flexRadioDefault1">
+                        Marcar todas
+                    </label>
+                    &nbsp; &nbsp; &nbsp;
+                    <input class="form-check-input" type="radio" name="flexRadioDefault" id="all_2">
+                    <label class="form-check-label" for="flexRadioDefault2">
+                        Desmarcar todas
+                    </label>
+                </div>
+
+                <br>
+
+                <div class="container">
+                    <div class="row" id="combo">
+                    </div>
+                    <br><br>
+                    <button type="button" name="carregar" id='acao' class="btn btn-success btn-lg" onclick="action()">Gerar PDF</button>
+                    <div id="form_mrct_ii">
+                        <span class="label label-info badge-pill" id="numero_ii">0</span>
+                        &nbsp; &nbsp; &nbsp; &nbsp;
+                        <button type="button" class="btn btn-light" id="all_1"
+                            onmouseover="Tip('Selecionar toda a página.')" onmouseout="UnTip()">Selecionar</button>
+                        <button type="button" id="automatica_ii" class="btn btn-primary"
+                            onclick="render_select()">Seleção
+                            Automática</button>
+                        <button type="button" class="btn btn-light active" id="all_2"
+                            onmouseover="Tip('Desmarcar toda a página.')" onmouseout="UnTip()">Desmarcar</button>
+                    </div>
+                    <br><br>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h3>Imagens salvas com sucesso.</h3>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" onclick="fdp()">Ver PDF</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal_mrct" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h3>Selecione o formato de exibição</h3>
+                    <div class="combo" id="combo_modal">
+                        <!--<select class="form-select">
+                            <option value="1">One</option>
+                            <option value="2">Two</option>
+                            <option value="3">Three</option>
+                        </select>-->
+                    </div>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-success" onclick="redireciona()">Ver PDF</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modal_erro" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h3>Mínimo de 3 imagens para seleção automática.</h3>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--<div class="modal fade" id="modal_erro" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h3>Mínimo de 3 imagens para seleção automática.</h3>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>-->
+    <div class="modal fade" id="modal_errro" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLongTitle">Mensagem</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <h3>Selecione um número apropriado de imagens para a folha.</h3>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Fechar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/js/bootstrap-datepicker.js"></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.8.0/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/wz_tooltip.js"></script>
+</body>
+
+</html>

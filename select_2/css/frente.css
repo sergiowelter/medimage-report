@@ -1,0 +1,14 @@
+*{
+    font-family: Helvetica, sans-serif;
+    
+  }
+  table{
+        font-size : 10px;
+        margin: auto;
+  }
+  .header{
+        
+        text-align: center;
+        margin-top: 10px;
+        line-height: 0.5;
+  }
